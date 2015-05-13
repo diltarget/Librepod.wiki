@@ -4,7 +4,7 @@ The driver system allows for implementing a driver in xml where you bring your o
 Lets say we need to add temperature/humidity modules so we need a way to call temperature and humidity of the individual devices
 <temp>
 
-<gettemp id="var">./temperature {id}</gettemp>
+\<gettemp id="var"\>./temperature {id}\</gettemp\>
 
 <gethum id="var">./humidity {id}</gethum>
 
