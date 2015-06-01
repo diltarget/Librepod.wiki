@@ -40,3 +40,5 @@ To make a JavaScript driver you need to be familiar with JavaScript modules. Let
 			
 	     }
      };
+
+The code you want to export to be a callable function is added in side the module.exports with two parameters. The first parameter is an object of the parameters being passed. The second is a callback function where the result of the function is passed.
