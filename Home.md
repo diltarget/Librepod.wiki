@@ -3,5 +3,7 @@ The wiki will function as a documentation page for people that want to learn how
 
 ### Recommended knowledge
 Basic understanding of XML
+
 Basic understanding of JavaScript
+
 Understand asynchronous callbacks in JavaScript
