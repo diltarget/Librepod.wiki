@@ -26,18 +26,17 @@ To make a JavaScript driver you need to be familiar with JavaScript modules. Let
 
      var data = {};
      module.exports={
-	set: function(i,callback)
-	{
-		if(i.tag == undefined || i.val == undefined) return;
-		data[i.tag]=i.val;
-		callback(i.val+" logged to "+i.tag);
-	},
-	get: function(i,callback)
-	{
+	     set: function(i,callback)
+	     {
+		     if(i.tag == undefined || i.val == undefined) return;
+		     data[i.tag]=i.val;
+		     callback(i.val+" logged to "+i.tag);
+	     },
+	     get: function(i,callback)
+	     {
 
-		if(i.tag == undefined) return;
-		
-		callback(data[i.tag]);
+		     if(i.tag == undefined) return;
+		     callback(data[i.tag]);
 			
-	}
+	     }
      };
